@@ -1,0 +1,80 @@
+{
+ "phase": "done",
+ "progress": 100,
+ "message": "Finished \u2014 2,000,000 events analysed in 125.2 s (MySQL: saved)",
+ "elapsed_sec": 126.0,
+ "updated": "2026-12-16T11:06:24",
+ "log": [
+  {
+   "t": 0.2,
+   "phase": "lake",
+   "message": "Exporting the data warehouse to the Parquet data lake"
+  },
+  {
+   "t": 1.8,
+   "phase": "spark",
+   "message": "Starting Spark (local mode)"
+  },
+  {
+   "t": 40.4,
+   "phase": "generate",
+   "message": "Generating 2,000,000 synthetic clickstream events with Spark"
+  },
+  {
+   "t": 47.2,
+   "phase": "write",
+   "message": "Writing clickstream to the lake as month-partitioned Parquet"
+  },
+  {
+   "t": 73.9,
+   "phase": "analyse",
+   "message": "2,000,000 events ready; running analytics"
+  },
+  {
+   "t": 87.0,
+   "phase": "analyse",
+   "message": "Conversion funnel by category"
+  },
+  {
+   "t": 91.7,
+   "phase": "analyse",
+   "message": "Traffic by hour and device"
+  },
+  {
+   "t": 97.5,
+   "phase": "analyse",
+   "message": "Product interest vs purchase"
+  },
+  {
+   "t": 109.6,
+   "phase": "analyse",
+   "message": "Market basket analysis with FP-Growth (Spark MLlib)"
+  },
+  {
+   "t": 118.4,
+   "phase": "analyse",
+   "message": "Window functions: growth, moving average, ranking"
+  },
+  {
+   "t": 120.9,
+   "phase": "analyse",
+   "message": "Customer cohort retention (Spark SQL)"
+  },
+  {
+   "t": 123.8,
+   "phase": "analyse",
+   "message": "Performance comparison"
+  },
+  {
+   "t": 125.2,
+   "phase": "save",
+   "message": "Saving results (JSON + MySQL bd_* tables)"
+  },
+  {
+   "t": 126.0,
+   "phase": "done",
+   "message": "Finished \u2014 2,000,000 events analysed in 125.2 s (MySQL: saved)"
+  }
+ ],
+ "ok": true
+}

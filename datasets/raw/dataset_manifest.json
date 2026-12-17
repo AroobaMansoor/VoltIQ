@@ -1,0 +1,33 @@
+{
+  "generator": "etl/generate_dataset.py",
+  "seed": 42,
+  "period": [
+    "2024-01-01",
+    "2026-10-31"
+  ],
+  "disclaimer": "SYNTHETIC academic demonstration data. Not real business records.",
+  "true_counts": {
+    "sales_lines": 15250,
+    "invoices": 9744,
+    "customers": 800,
+    "products": 300,
+    "suppliers": 15,
+    "stores": 10,
+    "purchase_lines": 10162,
+    "inventory_snapshots": 76649
+  },
+  "true_totals": {
+    "revenue": 2580728181.95,
+    "cost": 2249345170.0,
+    "profit": 331383011.95,
+    "units": 17868
+  },
+  "injected_issues": {
+    "sales": "1.5% duplicate rows, 130 invalid rows (orphan product/customer/store, negative/missing qty, invalid dates), mixed date formats, thousands separators, blank discount/payment, untrimmed lower-case store codes",
+    "customers": "18 duplicate rows, gender & city spelling variants, blank gender/city",
+    "products": "category & brand spelling variants, 4 duplicates, 2 invalid rows, blank reorder levels",
+    "suppliers": "1 duplicate, 1 blank lead time",
+    "purchases": "1% duplicates, 12 invalid rows (unknown supplier, zero qty)",
+    "inventory": "25 duplicates, 8 orphan rows"
+  }
+}

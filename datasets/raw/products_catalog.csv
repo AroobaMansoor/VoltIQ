@@ -1,0 +1,307 @@
+product_code,product_name,category,brand,cost_price,list_price,reorder_level,primary_supplier_id,launch_date,status
+SKU-LAP-001,Dell Inspiron 15 3530 16GB/512GB,Laptop,Dell,170430.0,200499.0,1,S12,02/04/2022,Active
+SKU-LAP-002,Dell Inspiron 15 3530 16GB/1TB,LAPTOPS,Dell,199490.0,225999.0,1,S01,2022-05-28,Discontinued
+SKU-LAP-003,Dell Latitude 5440 8GB/256GB,Laptops,Dell,212280.0,247499.0,1,S03,06-Aug-2022,Active
+SKU-LAP-004,Dell Latitude 5440 16GB/512GB,Laptops,Dell,263260.0,301999.0,1,S03,2022-07-29,Active
+SKU-LAP-005,Dell Latitude 5440 16GB/1TB,Laptops,Dell,299360.0,339499.0,1,S12,2023-02-03,Active
+SKU-LAP-006,Dell XPS 13 Plus 16GB/512GB,Laptops,Dell,559860.0,624499.0,1,S03,02/04/2023,Active
+SKU-LAP-007,Dell Vostro 3520 8GB/256GB,Laptops,Dell,122570.0,142499.0,1,S03,2022-12-04,Discontinued
+SKU-LAP-008,Dell Vostro 3520 16GB/1TB,Laptops,Dell,170970.0,195999.0,1,S12,2021-10-10,Active
+SKU-LAP-009,HP Pavilion 15 16GB/512GB,LAPTOPS,HP,197550.0,223999.0,1,S12,02-Jun-2022,Active
+SKU-LAP-010,HP Pavilion 15 16GB/1TB,Laptops,HP,221940.0,262499.0,1,S03,2022-10-31,Active
+SKU-LAP-011,HP EliteBook 840 G10 8GB/256GB,Laptops,HP,290730.0,328999.0,1,S03,2023-09-10,Active
+SKU-LAP-012,HP EliteBook 840 G10 16GB/512GB,Laptops,HP,344370.0,397999.0,1,S12,2022-10-26,Active
+SKU-LAP-013,HP EliteBook 840 G10 16GB/1TB,Laptops,HP,397010.0,458999.0,1,S06,2025-12-11,Discontinued
+SKU-LAP-014,HP Victus 16 16GB/512GB,laptop,HP,279880.0,313999.0,1,S12,03/07/2023,Active
+SKU-LAP-015,HP Victus 16 16GB/1TB,Laptops,HP,307340.0,355499.0,1,S12,2023-11-13,Active
+SKU-LAP-016,HP ProBook 450 G10 8GB/256GB,Laptops,HP,178080.0,204499.0,1,S12,2022-11-14,Active
+SKU-LAP-017,HP ProBook 450 G10 16GB/512GB,Laptops,HP,220230.0,253499.0,1,S06,2025-02-07,Active
+SKU-LAP-018,HP ProBook 450 G10 16GB/1TB,Laptops,HP,259560.0,290499.0,1,S06,2022-04-27,Active
+SKU-LAP-019,Lenovo IdeaPad Slim 3 16GB/512GB,Laptops,Lenovo,166200.0,185999.0,1,S12,26-Oct-2024,Active
+SKU-LAP-020,Lenovo IdeaPad Slim 3 16GB/1TB,Laptop,Lenovo,179670.0,210999.0,1,S06,2023-06-09,Active
+SKU-LAP-021,Lenovo ThinkPad E14 Gen 5 8GB/256GB,Laptops,Lenovo,214520.0,240999.0,1,S06,2023-10-24,Active
+SKU-LAP-022,Lenovo ThinkPad E14 Gen 5 16GB/512GB,Laptop,Lenovo,246350.0,290999.0,1,S01,2023-08-24,Active
+SKU-LAP-023,Lenovo Legion 5 Pro 8GB/256GB,Laptop,Lenovo,350580.0,391999.0,1,S12,2022-02-21,Active
+SKU-LAP-024,Lenovo Legion 5 Pro 16GB/512GB,Laptops,Lenovo,400410.0,470999.0,1,S06,2022-02-21,Active
+SKU-LAP-025,Lenovo Legion 5 Pro 16GB/1TB,Laptops,LENOVO,459960.0,538999.0,1,S01,2021-08-09,Active
+SKU-LAP-026,Lenovo Yoga 7i 8GB/256GB,Laptops,Lenovo,263170.0,294999.0,1,S01,2021-08-11,Active
+SKU-LAP-027,ASUS VivoBook 15 8GB/256GB,Laptops,ASUS,121370.0,142499.0,1,S01,2022-03-20,Active
+SKU-LAP-028,ASUS VivoBook 15 16GB/512GB,laptop,ASUS,159020.0,181499.0,1,S06,09-Aug-2023,Active
+SKU-LAP-029,ASUS VivoBook 15 16GB/1TB,Laptops,ASUS,184190.0,204999.0,1,S03,06-Aug-2022,Active
+SKU-LAP-030,ASUS ZenBook 14 OLED 16GB/512GB,Laptops,ASUS,291340.0,345999.0,1,S01,2023-06-28,Active
+SKU-LAP-031,ASUS ROG Strix G16 8GB/256GB,Laptops,ASUS,364530.0,407999.0,1,S06,2021-12-11,Active
+SKU-LAP-032,ASUS ROG Strix G16 16GB/512GB,Laptops,ASUS,437110.0,515499.0,1,S06,2023-03-25,Active
+SKU-LAP-033,ASUS ROG Strix G16 16GB/1TB,Laptops,ASUS,517110.0,592499.0,1,S03,01/05/2023,Active
+SKU-LAP-034,ASUS TUF Gaming A15 8GB/256GB,Laptop,ASUS,223100.0,248999.0,1,S03,2023-01-25,Active
+SKU-LAP-035,ASUS TUF Gaming A15 16GB/512GB,Laptops,ASUS,283930.0,318999.0,1,S01,2023-03-30,Active
+SKU-LAP-036,ASUS TUF Gaming A15 16GB/1TB,LAPTOPS,ASUS,304660.0,342499.0,,S06,24-Nov-2022,Active
+SKU-LAP-037,Apple MacBook Air M2 16GB/512GB,laptop,Apple,341120.0,402499.0,1,S12,2025-05-19,Active
+SKU-LAP-038,Apple MacBook Air M2 16GB/1TB,Laptops,Apple,400320.0,457499.0,1,S01,2023-10-21,Active
+SKU-LAP-039,Apple MacBook Air M3 16GB/1TB,Laptop,Apple,492390.0,548999.0,1,S03,12/04/2022,Active
+SKU-LAP-040,Apple MacBook Pro 14 M3 8GB/256GB,laptop,Apple,512360.0,600499.0,1,S01,2022-05-23,Active
+SKU-MOB-001,Samsung Galaxy A15 256GB,smartphone,Samsung,49060.0,54999.0,1,S06,04-Sep-2022,Active
+SKU-MOB-002,Samsung Galaxy A15 512GB,Smartphones,Samsung,55040.0,63699.0,1,S10,2024-07-30,Active
+SKU-MOB-003,Samsung Galaxy A35 128GB,smartphone,Samsung,82250.0,93499.0,1,S06,2022-02-28,Active
+SKU-MOB-004,Samsung Galaxy A35 256GB,Mobile Phones,Samsung,94240.0,103499.0,1,S10,27/07/2023,Active
+SKU-MOB-005,Samsung Galaxy A35 512GB,Smartphones,Samsung,109080.0,122999.0,1,S10,2023-01-23,Active
+SKU-MOB-006,Samsung Galaxy A55 128GB,Smartphones,Samsung,109160.0,126499.0,1,S10,2023-08-21,Active
+SKU-MOB-007,Samsung Galaxy A55 512GB,Smartphones,Samsung,145890.0,165999.0,1,S06,2023-09-10,Active
+SKU-MOB-008,Samsung Galaxy S24 128GB,Mobile Phones,Samsung,238100.0,263999.0,1,S05,24/09/2021,Active
+SKU-MOB-009,Samsung Galaxy S24 256GB,Smartphones,Samsung,281390.0,307999.0,1,S06,2023-11-12,Active
+SKU-MOB-010,Samsung Galaxy S24 512GB,Mobile Phones,Samsung,307890.0,339999.0,1,S06,2023-07-31,Active
+SKU-MOB-011,Samsung Galaxy S24 Ultra 256GB,Smartphones,Samsung,443770.0,483499.0,1,S02,2023-07-19,Active
+SKU-MOB-012,Samsung Galaxy S24 Ultra 512GB,Smartphones,Samsung,518780.0,565999.0,1,S02,2022-01-05,Active
+SKU-MOB-013,Samsung Galaxy Z Flip6 128GB,Smartphones,Samsung,341800.0,372499.0,1,S05,26/08/2023,Active
+SKU-MOB-014,Samsung Galaxy Z Flip6 256GB,Smartphones,Samsung,387040.0,424999.0,1,S02,03-Mar-2022,Active
+SKU-MOB-015,Samsung Galaxy Z Flip6 512GB,Smartphones,Samsung,437680.0,495499.0,1,S06,2025-08-23,Active
+SKU-MOB-016,Apple iPhone 13 128GB,smartphone,Apple,188390.0,205999.0,1,S10,2023-01-09,Active
+SKU-MOB-017,Apple iPhone 13 512GB,Smartphones,Apple,253790.0,278499.0,1,S10,2021-08-31,Active
+SKU-MOB-018,Apple iPhone 15 128GB,Smartphones,Apple,287570.0,332999.0,1,S02,2022-10-27,Active
+SKU-MOB-019,Apple iPhone 15 256GB,Smartphones,Apple,332420.0,367999.0,1,S06,2023-03-12,Active
+SKU-MOB-020,Apple iPhone 15 512GB,smartphone,Apple,388190.0,433499.0,1,S10,2021-08-29,Discontinued
+SKU-MOB-021,Apple iPhone 15 Pro Max 128GB,Smart Phones,Apple,493120.0,543999.0,1,S02,31/01/2023,Active
+SKU-MOB-022,Apple iPhone 15 Pro Max 256GB,Smartphones,Apple,536310.0,614499.0,1,S06,2022-08-12,Active
+SKU-MOB-023,Apple iPhone 15 Pro Max 512GB,Smartphones,Apple,630570.0,719999.0,1,S06,2023-08-13,Active
+SKU-MOB-024,Apple iPhone 16 128GB,Smartphones,Apple,309630.0,355999.0,1,S10,29/09/2022,Active
+SKU-MOB-025,Apple iPhone 16 256GB,Smartphones,Apple,360810.0,399499.0,1,S06,04/10/2022,Active
+SKU-MOB-026,Apple iPhone 16 512GB,Smartphones,Apple,420840.0,484499.0,1,S02,2023-01-13,Active
+SKU-MOB-027,Xiaomi Redmi 13C 128GB,Smartphones,Xiaomi,27340.0,31699.0,1,S02,2022-11-06,Active
+SKU-MOB-028,Xiaomi Redmi 13C 256GB,Smart Phones,Xiaomi,31910.0,36199.0,1,S10,23/11/2023,Active
+SKU-MOB-029,Xiaomi Redmi 13C 512GB,Smartphones,Xiaomi,36010.0,41399.0,1,S10,21/08/2021,Active
+SKU-MOB-030,Xiaomi Redmi Note 13 256GB,Smartphones,Xiaomi,59070.0,65899.0,1,S06,24/09/2023,Active
+SKU-MOB-031,Xiaomi Redmi Note 13 512GB,Smart Phones,Xiaomi,68180.0,74999.0,1,S02,2021-09-05,Active
+SKU-MOB-032,Xiaomi Redmi Note 13 Pro 128GB,Smartphones,Xiaomi,78800.0,88499.0,1,S02,20/09/2023,Active
+SKU-MOB-033,Xiaomi Redmi Note 13 Pro 256GB,Smartphones,Xiaomi,88860.0,100999.0,1,S10,16/06/2022,Active
+SKU-MOB-034,Xiaomi Redmi Note 13 Pro 512GB,Smart Phones,Xiaomi,105590.0,118499.0,1,S02,02-Feb-2022,Active
+SKU-MOB-035,Xiaomi Xiaomi 14T 128GB,smartphone,Xiaomi,139910.0,160999.0,1,S05,2022-07-13,Active
+SKU-MOB-036,Xiaomi Xiaomi 14T 256GB,Smartphones,Xiaomi,164960.0,186999.0,1,S05,01/07/2023,Active
+SKU-MOB-037,Xiaomi Xiaomi 14T 512GB,Smartphones,Xiaomi,193360.0,216499.0,1,S05,2025-08-09,Active
+SKU-MOB-038,Sony Xperia 10 VI 256GB,Mobile Phones,Sony,118830.0,137999.0,1,S10,2021-10-29,Active
+SKU-MOB-039,Sony Xperia 10 VI 512GB,Smartphones,Sony,142310.0,162999.0,1,S05,2021-11-08,Active
+SKU-MOB-040,Infinix Hot 40 128GB,Smartphones,Infinix,31790.0,36099.0,1,S05,2023-08-31,Active
+SKU-MOB-041,Infinix Hot 40 256GB,smartphone,Infinix,37140.0,40699.0,1,S10,2023-10-28,Active
+SKU-MOB-042,Infinix Hot 40 512GB,smartphone,INFINIX,40830.0,47399.0,1,S02,09/01/2026,Active
+SKU-MOB-043,Infinix Note 40 Pro 128GB,Smartphones,Infinix,55370.0,63599.0,1,S02,14-Feb-2025,Active
+SKU-MOB-044,Infinix Note 40 Pro 256GB,Smartphones,Infinix,62550.0,71599.0,1,S02,2022-02-27,Discontinued
+SKU-MOB-045,Tecno Spark 20 128GB,Smartphones,TECNO,28830.0,33199.0,1,S05,2021-08-27,Discontinued
+SKU-MOB-046,Tecno Spark 20 256GB,Smart Phones,Tecno,33870.0,38499.0,1,S05,2022-12-06,Active
+SKU-MOB-047,Tecno Spark 20 512GB,Smartphones,Tecno,39250.0,43799.0,1,S10,2023-04-07,Active
+SKU-MOB-048,Tecno Camon 30 128GB,Smartphones,Tecno,57350.0,65399.0,1,S05,25/08/2022,Active
+SKU-MOB-049,Tecno Camon 30 256GB,Smartphones,Tecno,65030.0,75599.0,,S10,2022-04-02,Active
+SKU-MOB-050,Tecno Camon 30 512GB,Smartphones,Tecno,79430.0,87099.0,1,S02,22/09/2023,Discontinued
+SKU-TAB-001,Apple iPad Air M2 64GB Wi-Fi,Tablets,Apple,182380.0,214499.0,1,S12,25-Apr-2022,Active
+SKU-TAB-002,Apple iPad Air M2 128GB Wi-Fi,Tablets,APPLE,206200.0,236499.0,1,S02,2022-11-26,Active
+SKU-TAB-003,Apple iPad Air M2 256GB Wi-Fi+Cellular,TABLETS,Apple,240270.0,281999.0,1,S12,2024-06-08,Discontinued
+SKU-TAB-004,Apple iPad Pro 11 M4 64GB Wi-Fi,Tablets,Apple,318820.0,360499.0,1,S02,2021-11-21,Discontinued
+SKU-TAB-005,Apple iPad Pro 11 M4 128GB Wi-Fi,Tablets,Apple,350420.0,395999.0,1,S12,2025-03-20,Active
+SKU-TAB-006,Apple iPad Pro 11 M4 256GB Wi-Fi+Cellular,Tablets,Apple,412370.0,471499.0,1,S02,2023-11-07,Active
+SKU-TAB-007,Samsung Galaxy Tab A9 64GB Wi-Fi,Tablets,Samsung,45340.0,51299.0,1,S02,06/05/2023,Active
+SKU-TAB-008,Samsung Galaxy Tab A9 128GB Wi-Fi,Tablets,Samsung,49160.0,57599.0,1,S12,28-Sep-2022,Active
+SKU-TAB-009,Samsung Galaxy Tab A9 256GB Wi-Fi+Cellular,TABLETS,Samsung,58670.0,68699.0,1,S12,24/11/2023,Discontinued
+SKU-TAB-010,Samsung Galaxy Tab S9 FE 64GB Wi-Fi,tablet,Samsung,98480.0,112999.0,1,S02,07/07/2022,Discontinued
+SKU-TAB-011,Samsung Galaxy Tab S9 FE 128GB Wi-Fi,TABLETS,Samsung,108530.0,125999.0,1,S06,2021-11-18,Active
+SKU-TAB-012,Samsung Galaxy Tab S9 FE 256GB Wi-Fi+Cellular,Tablets,Samsung,132720.0,155999.0,1,S02,2022-03-04,Active
+SKU-TAB-013,Samsung Galaxy Tab S9 64GB Wi-Fi,Tablets,Samsung,181570.0,206499.0,1,S06,03-Mar-2026,Active
+SKU-TAB-014,Samsung Galaxy Tab S9 128GB Wi-Fi,Tablets,Samsung,199090.0,230499.0,1,S02,26/03/2022,Active
+SKU-TAB-015,Samsung Galaxy Tab S9 256GB Wi-Fi+Cellular,Tablets,Samsung,254700.0,284999.0,1,S06,2022-04-28,Active
+SKU-TAB-016,Lenovo Tab M10 Plus 64GB Wi-Fi,Tablets,Lenovo,41900.0,46599.0,1,S06,22/07/2021,Active
+SKU-TAB-017,Lenovo Tab M10 Plus 256GB Wi-Fi+Cellular,TABLETS,Lenovo,57890.0,66299.0,1,S02,2024-11-29,Active
+SKU-TAB-018,Lenovo Tab P12 64GB Wi-Fi,Tablets,Lenovo,82300.0,95899.0,1,S02,2023-10-18,Active
+SKU-TAB-019,Lenovo Tab P12 128GB Wi-Fi,Tablets,Lenovo,93340.0,106999.0,1,S12,23/12/2022,Active
+SKU-TAB-020,Lenovo Tab P12 256GB Wi-Fi+Cellular,tablet,Lenovo,110610.0,129999.0,1,S02,2025-06-05,Active
+SKU-TAB-021,Xiaomi Redmi Pad SE 64GB Wi-Fi,Tablets,Xiaomi,40110.0,44799.0,1,S06,10/05/2022,Active
+SKU-TAB-022,Xiaomi Redmi Pad SE 128GB Wi-Fi,Tablets,Xiaomi,43970.0,49399.0,1,S12,2021-11-15,Active
+SKU-TAB-023,Xiaomi Redmi Pad SE 256GB Wi-Fi+Cellular,Tablets,Xiaomi,52730.0,61599.0,1,S12,08-Dec-2022,Active
+SKU-TAB-024,Xiaomi Xiaomi Pad 6 64GB Wi-Fi,TABLETS,Xiaomi,82680.0,92399.0,1,S12,2021-10-07,Active
+SKU-TAB-025,Xiaomi Xiaomi Pad 6 256GB Wi-Fi+Cellular,Tablets,Xiaomi,105260.0,121999.0,1,S12,2023-06-02,Active
+SKU-WCH-001,Apple Watch SE 40mm,Smartwatches,Apple,61860.0,77899.0,1,S02,2023-11-25,Active
+SKU-WCH-002,Apple Watch SE 44mm,Smartwatches,Apple,65410.0,82299.0,1,S07,2023-03-21,Active
+SKU-WCH-003,Apple Watch Series 9 44mm,Smartwatches,Apple,100320.0,138999.0,1,S07,08/07/2022,Active
+SKU-WCH-004,Apple Watch Series 9 LTE 44mm,Smartwatches,Apple,109580.0,148999.0,1,S02,14/06/2022,Active
+SKU-WCH-005,Apple Watch Ultra 2 LTE 44mm,Smartwatches,Apple,215300.0,292999.0,1,S07,2022-09-03,Active
+SKU-WCH-006,Samsung Galaxy Watch6 40mm,Smartwatches,Samsung,54300.0,73099.0,1,S13,2023-06-06,Active
+SKU-WCH-007,Samsung Galaxy Watch6 44mm,Smartwatches,Samsung,60230.0,75899.0,1,S02,13/06/2022,Active
+SKU-WCH-008,Samsung Galaxy Watch6 LTE 44mm,Smartwatches,SAMSUNG,65330.0,88899.0,1,S02,2021-11-02,Active
+SKU-WCH-009,Samsung Galaxy Watch6 Classic 40mm,Smartwatches,Samsung,77570.0,96499.0,,S02,2023-09-29,Active
+SKU-WCH-010,Samsung Galaxy Watch6 Classic 44mm,Smartwatches,Samsung,81230.0,105999.0,1,S13,2022-11-19,Active
+SKU-WCH-011,Samsung Galaxy Watch6 Classic LTE 44mm,Smart Watches,Samsung,89450.0,116999.0,1,S13,2024-11-13,Active
+SKU-WCH-012,Samsung Galaxy Fit3 40mm,Smartwatches,Samsung,11990.0,15799.0,1,S02,2021-08-10,Active
+SKU-WCH-013,Samsung Galaxy Fit3 44mm,Smartwatches,Samsung,13840.0,17199.0,1,S07,23/09/2021,Discontinued
+SKU-WCH-014,Xiaomi Smart Band 8 40mm,Smartwatches,Xiaomi,7110.0,9550.0,1,S07,2022-01-11,Active
+SKU-WCH-015,Xiaomi Smart Band 8 44mm,smartwatch,Xiaomi,8440.0,10299.0,1,S07,2024-12-05,Active
+SKU-WCH-016,Xiaomi Smart Band 8 LTE 44mm,Smartwatches,Xiaomi,8550.0,11299.0,1,S07,2023-07-22,Active
+SKU-WCH-017,Xiaomi Watch 2 Pro 40mm,Smartwatches,Xiaomi,39900.0,52499.0,1,S13,17/10/2022,Active
+SKU-WCH-018,Huawei Watch GT 4 40mm,Smartwatches,Huawei,46110.0,62699.0,1,S07,26-Jul-2021,Active
+SKU-WCH-019,Huawei Watch GT 4 44mm,Smart Watches,Huawei,50590.0,67099.0,1,S07,14/03/2023,Active
+SKU-WCH-020,Huawei Watch GT 4 LTE 44mm,Smartwatches,Huawei,57440.0,75199.0,1,S02,2022-07-08,Active
+SKU-WCH-021,Huawei Band 9 40mm,Smartwatches,Huawei,9660.0,12399.0,1,S07,2022-11-15,Active
+SKU-WCH-022,Huawei Band 9 LTE 44mm,Smartwatches,Huawei,11610.0,15399.0,1,S02,2021-10-22,Active
+SKU-WCH-023,Amazfit GTR 4 40mm,Smartwatches,AMAZFIT,31180.0,41399.0,1,S02,2023-08-12,Active
+SKU-WCH-024,Amazfit GTR 4 LTE 44mm,Smart Watches,Amazfit,37760.0,51799.0,1,S13,2021-08-19,Active
+SKU-WCH-025,Amazfit Bip 5 40mm,Smart Watches,Amazfit,15680.0,20699.0,1,S07,2023-02-27,Active
+SKU-AUD-001,Sony WH-1000XM5 Black,Earphones,Sony,76200.0,99999.0,1,S14,2022-01-28,Active
+SKU-AUD-002,Sony WH-1000XM5 White,Headphones,Sony,68200.0,97499.0,1,S14,2026-06-04,Active
+SKU-AUD-003,Sony WF-1000XM5 Blue,Headphones,Sony,54860.0,82499.0,1,S13,2022-11-04,Active
+SKU-AUD-004,Sony WF-C700N Black,Head Phones,SONY,18660.0,26099.0,1,S13,15/04/2022,Active
+SKU-AUD-005,Sony WF-C700N White,Headphones,Sony,17240.0,26399.0,1,S13,2023-03-19,Discontinued
+SKU-AUD-006,Sony WF-C700N Blue,headphone,Sony,17820.0,26299.0,1,S14,05-Oct-2021,Active
+SKU-AUD-007,Apple AirPods 3rd Gen Black,Headphones,Apple,37880.0,52899.0,1,S14,17-Oct-2021,Active
+SKU-AUD-008,Apple AirPods 3rd Gen Blue,Headphones,Apple,36880.0,51899.0,1,S13,2024-06-10,Active
+SKU-AUD-009,Apple AirPods Pro 2 Black,Headphones,Apple,48660.0,69999.0,1,S14,2023-02-08,Active
+SKU-AUD-010,Apple AirPods Pro 2 White,Headphones,Apple,48630.0,72199.0,1,S13,13/09/2023,Active
+SKU-AUD-011,Apple AirPods Pro 2 Blue,headphone,Apple,53300.0,74599.0,1,S07,21/03/2022,Active
+SKU-AUD-012,Apple AirPods Max Black,Earphones,Apple,135710.0,177499.0,1,S07,2023-09-19,Active
+SKU-AUD-013,Apple AirPods Max White,Headphones,Apple,113320.0,173999.0,1,S14,2021-07-26,Active
+SKU-AUD-014,Apple AirPods Max Blue,Headphones,Apple,122310.0,183499.0,1,S07,18-Jun-2023,Active
+SKU-AUD-015,Samsung Galaxy Buds FE Black,Headphones,Samsung,13280.0,18799.0,1,S14,2023-01-02,Discontinued
+SKU-AUD-016,Samsung Galaxy Buds2 Pro White,Headphones,Samsung,30320.0,42299.0,1,S07,27/03/2023,Active
+SKU-AUD-017,Samsung Galaxy Buds2 Pro Blue,Head Phones,Samsung,31650.0,42499.0,2,S07,2022-09-04,Active
+SKU-AUD-018,Xiaomi Redmi Buds 5 Black,Head Phones,Xiaomi,5690.0,7300.0,1,S13,2022-06-30,Active
+SKU-AUD-019,Xiaomi Redmi Buds 5 White,Headphones,XIAOMI,5390.0,7500.0,1,S14,20-Jan-2025,Active
+SKU-AUD-020,Xiaomi Redmi Buds 5 Blue,Headphones,Xiaomi,5830.0,7750.0,1,S13,2023-09-07,Active
+SKU-AUD-021,Xiaomi Redmi Buds 5 Pro Black,headphone,Xiaomi,8150.0,12199.0,1,S13,2025-02-05,Active
+SKU-AUD-022,Xiaomi Redmi Buds 5 Pro White,Headphones,Xiaomi,9490.0,12599.0,1,S14,2026-04-25,Active
+SKU-AUD-023,JBL Tune 520BT Black,Headphones,JBL,8860.0,11599.0,1,S13,2021-08-17,Active
+SKU-AUD-024,JBL Tune 520BT White,Headphones,JBL,7490.0,11399.0,1,S14,2022-07-19,Active
+SKU-AUD-025,JBL Tune 520BT Blue,Headphones,JBL,8370.0,11699.0,1,S13,2021-08-22,Active
+SKU-AUD-026,JBL Live 660NC White,Head Phones,JBL,24610.0,32599.0,1,S07,2023-09-04,Active
+SKU-AUD-027,JBL Wave Beam White,headphone,JBL,7060.0,9750.0,1,S14,07-Jan-2023,Active
+SKU-AUD-028,JBL Wave Beam Blue,Headphones,JBL,7030.0,9950.0,1,S14,27/10/2022,Active
+SKU-AUD-029,Audionic Airbud 550 Black,Headphones,Audionic,3030.0,4150.0,1,S07,2023-03-12,Active
+SKU-AUD-030,Audionic Airbud 550 White,Head Phones,Audionic,2860.0,4200.0,1,S13,2023-04-23,Active
+SKU-AUD-031,Audionic Airbud 550 Blue,Headphones,Audionic,3360.0,4350.0,1,S07,2021-11-25,Active
+SKU-AUD-032,Audionic Blue Beats B-747 Black,Headphones,Audionic,4360.0,6300.0,1,S07,2025-01-16,Active
+SKU-AUD-033,Anker Soundcore Life Q30 Black,Headphones,Anker,15200.0,19499.0,1,S14,17-Jan-2022,Active
+SKU-AUD-034,LG Tone Free T90 Black,Headphones,LG,34410.0,46199.0,1,S14,19-Nov-2022,Active
+SKU-AUD-035,LG Tone Free T90 White,Headphones,LG,31630.0,47299.0,1,S14,2023-06-22,Active
+SKU-GAM-001,Sony PlayStation 5 Slim Disc Standard,Gaming Consoles,Sony,152860.0,169999.0,1,S06,2022-10-25,Active
+SKU-GAM-002,Sony PlayStation 5 Slim Digital Standard,Gaming Consoles,Sony,133390.0,148999.0,1,S15,2022-07-15,Active
+SKU-GAM-003,Sony PlayStation 5 Slim Digital Bundle,Gaming Consoles,Sony,153610.0,169499.0,1,S15,09-Sep-2023,Active
+SKU-GAM-004,Sony PlayStation 5 Pro Bundle,Gaming,SONY,265860.0,289999.0,1,S06,24-Jul-2021,Active
+SKU-GAM-005,Sony DualSense Edge Controller Standard,Gaming Consoles,Sony,54190.0,60299.0,1,S06,21-Jul-2021,Discontinued
+SKU-GAM-006,Sony DualSense Edge Controller Bundle,Gaming Consoles,SONY,67030.0,72999.0,1,S06,09/09/2021,Active
+SKU-GAM-007,Microsoft Xbox Series X Standard,Gaming Consoles,Microsoft,156710.0,171499.0,1,S06,03-Oct-2023,Active
+SKU-GAM-008,Microsoft Xbox Series S Standard,gaming console,Microsoft,89890.0,101999.0,1,S06,2023-03-07,Active
+SKU-GAM-009,Microsoft Xbox Series S Bundle,Gaming Consoles,Microsoft,104470.0,117999.0,1,S15,19-Aug-2022,Active
+SKU-GAM-010,Nintendo Switch OLED Standard,Gaming Consoles,Nintendo,97250.0,109499.0,1,S06,2022-08-15,Active
+SKU-GAM-011,Nintendo Switch Lite Standard,Gaming Consoles,Nintendo,61970.0,68799.0,1,S15,2021-11-12,Active
+SKU-GAM-012,ASUS ROG Ally Z1 Extreme Standard,Gaming Consoles,ASUS,186200.0,209499.0,1,S15,2022-11-09,Active
+SKU-GAM-013,ASUS ROG Ally Z1 Extreme Bundle,Gaming Consoles,ASUS,220650.0,241999.0,1,S15,21-Dec-2021,Active
+SKU-GAM-014,Lenovo Legion Go Standard,Gaming Consoles,Lenovo,203340.0,221499.0,1,S15,23/08/2024,Active
+SKU-GAM-015,Lenovo Legion Go Bundle,Gaming Consoles,Lenovo,232240.0,259499.0,1,S15,10-Jun-2023,Active
+SKU-TV-001,"Samsung Crystal UHD CU7000 75""",Televisions,SAMSUNG,200620.0,241999.0,1,S04,2023-10-19,Active
+SKU-TV-002,"Samsung Neo QLED QN90C 43""",Televisions,SAMSUNG,327310.0,373999.0,1,S05,2022-03-16,Active
+SKU-TV-003,"Samsung Neo QLED QN90C 55""",Televisions,Samsung,440470.0,530999.0,1,S04,2023-02-03,Active
+SKU-TV-004,"Samsung The Frame LS03 43""",Televisions,Samsung,205580.0,242999.0,1,S04,15-Jan-2023,Active
+SKU-TV-005,"Samsung The Frame LS03 55""",TV,Samsung,299980.0,344999.0,1,S04,2023-06-13,Active
+SKU-TV-006,"Samsung The Frame LS03 75""",LED TV,Samsung,598910.0,687499.0,1,S09,2022-01-03,Active
+SKU-TV-007,"Samsung QLED Q60C 55""",Televisions,Samsung,176120.0,214999.0,1,S09,2022-03-26,Active
+SKU-TV-008,"Samsung QLED Q60C 65""",Televisions,Samsung,255720.0,297999.0,1,S09,2023-01-04,Active
+SKU-TV-009,"Samsung QLED Q60C 75""",Televisions,Samsung,351490.0,429999.0,1,S09,20-Feb-2022,Active
+SKU-TV-010,"LG UHD UR8050 43""",television,LG,69370.0,81499.0,1,S09,2023-05-15,Active
+SKU-TV-011,"LG UHD UR8050 55""",Televisions,LG,97400.0,113499.0,1,S04,2023-08-11,Active
+SKU-TV-012,"LG UHD UR8050 75""",Televisions,LG,190000.0,231999.0,1,S09,19/01/2023,Active
+SKU-TV-013,"LG OLED evo C3 43""",television,LG,337290.0,412999.0,1,S04,2025-11-05,Active
+SKU-TV-014,"LG QNED 80 55""",Televisions,LG,211560.0,253499.0,1,S09,2022-08-09,Active
+SKU-TV-015,"Sony Bravia X75K 65""",Televisions,Sony,179900.0,221499.0,1,S05,2022-04-30,Active
+SKU-TV-016,"Sony Bravia X75K 75""",TV,Sony,251940.0,302999.0,1,S05,2021-09-07,Active
+SKU-TV-017,"Sony Bravia X90L 75""",Televisions,SONY,729540.0,843999.0,1,S05,2022-06-03,Active
+SKU-TV-018,"Sony Bravia A80L OLED 43""",Televisions,Sony,422160.0,487499.0,1,S05,26/12/2021,Active
+SKU-TV-019,"Sony Bravia A80L OLED 55""",Televisions,Sony,568350.0,697499.0,1,S04,2021-08-19,Active
+SKU-TV-020,"Sony Bravia A80L OLED 75""",Televisions,Sony,1211400.0,1408999.0,1,S09,2022-01-27,Active
+SKU-TV-021,"TCL P635 4K 55""",Televisions,TCL,73450.0,83499.0,1,S04,14/06/2026,Active
+SKU-TV-022,"TCL C745 QLED 55""",Televisions,TCL,155810.0,178499.0,1,S09,2023-02-11,Active
+SKU-TV-023,"TCL C745 QLED 75""",LED TV,TCL,300470.0,356999.0,1,S05,2021-11-13,Active
+SKU-TV-024,"Haier H55K66UG 75""",Televisions,Haier,169550.0,199999.0,1,S09,01-Oct-2023,Active
+SKU-TV-025,"Xiaomi TV A Pro 43""",Televisions,Xiaomi,68250.0,78999.0,1,S09,2023-06-24,Active
+SKU-TV-026,"Xiaomi TV A Pro 55""",LED TV,Xiaomi,91770.0,112499.0,1,S04,2022-06-27,Active
+SKU-TV-027,"Xiaomi TV A Pro 65""",Televisions,Xiaomi,136630.0,158499.0,1,S09,26/11/2021,Discontinued
+SKU-TV-028,"Hisense A6K 4K 43""",Televisions,Hisense,58170.0,67399.0,1,S09,25/09/2021,Active
+SKU-TV-029,"Hisense A6K 4K 55""",television,Hisense,72550.0,89499.0,1,S04,2023-09-07,Active
+SKU-TV-030,"Hisense A6K 4K 65""",Televisions,HISENSE,112580.0,136999.0,1,S04,2022-11-14,Active
+SKU-CAM-001,Sony Alpha a6400 Body Only,Cameras,Sony,234040.0,272499.0,1,S06,26-May-2022,Active
+SKU-CAM-002,Sony Alpha a6400 Kit Lens,CAMERAS,SONY,257340.0,310999.0,1,S11,2022-09-09,Active
+SKU-CAM-003,Sony Alpha a7 IV Body Only,Cameras,Sony,593240.0,711499.0,1,S06,2023-02-12,Active
+SKU-CAM-004,Sony Alpha a7 IV Kit Lens,camera,Sony,715530.0,825499.0,1,S06,2023-02-27,Discontinued
+SKU-CAM-005,Sony ZV-E10 Body Only,camera,Sony,188360.0,214499.0,1,S06,2026-05-07,Active
+SKU-CAM-006,Sony ZV-E10 Kit Lens,camera,Sony,211730.0,253499.0,1,S06,2023-03-18,Active
+SKU-CAM-007,Canon EOS R50 Body Only,Cameras,Canon,211690.0,240999.0,1,S11,2021-08-21,Active
+SKU-CAM-008,Canon EOS R50 Kit Lens,Cameras,Canon,246490.0,289499.0,1,S11,2023-10-10,Active
+SKU-CAM-009,Canon EOS R6 Mark II Body Only,Cameras,Canon,745540.0,881999.0,1,S06,2023-08-02,Active
+SKU-CAM-010,Canon EOS R6 Mark II Kit Lens,camera,Canon,904210.0,1039499.0,1,S11,2023-08-09,Active
+SKU-CAM-011,Canon EOS 250D Body Only,Cameras,Canon,165690.0,189999.0,1,S11,2021-12-13,Active
+SKU-CAM-012,Nikon Z50 Body Only,Cameras,Nikon,219680.0,260999.0,1,S11,2021-09-07,Active
+SKU-CAM-013,Nikon Z50 Kit Lens,Cameras,Nikon,245500.0,294999.0,1,S06,2023-04-20,Active
+SKU-CAM-014,Nikon Z6 II Body Only,Cameras,Nikon,506660.0,603999.0,1,S06,27/10/2021,Active
+SKU-CAM-015,Fujifilm X-T30 II Body Only,Cameras,FUJIFILM,242260.0,293499.0,1,S11,21/03/2023,Active
+SKU-CAM-016,Fujifilm X-T30 II Kit Lens,Cameras,Fujifilm,290540.0,344499.0,1,S11,19/09/2021,Active
+SKU-CAM-017,GoPro HERO12 Black Body Only,Cameras,GoPro,109630.0,128499.0,1,S11,15/06/2026,Active
+SKU-CAM-018,GoPro HERO12 Black Kit Lens,camera,GoPro,127440.0,153499.0,1,S11,15/08/2022,Active
+SKU-CAM-019,DJI Osmo Pocket 3 Body Only,Cameras,DJI,131070.0,158999.0,1,S06,2021-08-20,Active
+SKU-CAM-020,DJI Osmo Pocket 3 Kit Lens,Cameras,DJI,158730.0,186499.0,1,S06,2021-09-22,Active
+SKU-ACC-001,Logitech M185 Wireless Mouse Standard,Computer Accessories,Logitech,1660.0,3000.0,1,S14,2021-10-05,Active
+SKU-ACC-002,Logitech M185 Wireless Mouse Pro,Computer Accessories,Logitech,2250.0,3650.0,1,S07,20-Jul-2022,Active
+SKU-ACC-003,Logitech MX Master 3S Standard,Accessories,Logitech,21580.0,31699.0,1,S03,2023-06-21,Active
+SKU-ACC-004,Logitech MX Master 3S Pro,Computer Accessories,Logitech,25050.0,40599.0,1,S07,05-Aug-2021,Active
+SKU-ACC-005,Logitech K380 Keyboard Standard,Computer Accessories,Logitech,6400.0,9250.0,1,S14,17-May-2024,Active
+SKU-ACC-006,Logitech K380 Keyboard Pro,Computer Accessories,Logitech,7480.0,11799.0,1,S13,2023-10-01,Active
+SKU-ACC-007,Logitech G502 HERO Mouse Standard,PC Accessories,Logitech,7450.0,13199.0,1,S14,18/04/2022,Active
+SKU-ACC-008,Logitech G502 HERO Mouse Pro,computer accessory,Logitech,9470.0,16999.0,1,S07,2022-09-29,Active
+SKU-ACC-009,Logitech C920 HD Webcam Pro,Computer Accessories,LOGITECH,17880.0,25799.0,1,S07,05/11/2025,Active
+SKU-ACC-010,HP X200 Wireless Mouse Standard,Computer Accessories,HP,1400.0,2400.0,1,S03,2023-05-24,Active
+SKU-ACC-011,HP X200 Wireless Mouse Pro,Computer Accessories,HP,2050.0,2950.0,1,S03,22-May-2023,Active
+SKU-ACC-012,HP 150 Wired Keyboard Standard,computer accessory,HP,1260.0,2250.0,4,S14,25-Apr-2026,Active
+SKU-ACC-013,HP 150 Wired Keyboard Pro,PC Accessories,HP,1550.0,2650.0,1,S03,2023-06-15,Active
+SKU-ACC-014,Dell KM3322W Combo Standard,Computer Accessories,Dell,4830.0,7950.0,1,S13,2022-06-16,Active
+SKU-ACC-015,Dell KM3322W Combo Pro,PC Accessories,Dell,6820.0,9900.0,1,S03,2023-06-26,Active
+SKU-ACC-016,Dell P2422H 24in Monitor Standard,Computer Accessories,Dell,37580.0,63699.0,1,S13,2023-01-15,Active
+SKU-ACC-017,Samsung T7 Portable SSD 1TB Standard,PC Accessories,SAMSUNG,20590.0,34899.0,1,S07,31/08/2021,Active
+SKU-ACC-018,Samsung T7 Portable SSD 1TB Pro,PC Accessories,Samsung,24010.0,42799.0,1,S13,2023-04-22,Active
+SKU-ACC-019,Samsung EVO Plus 128GB microSD Standard,computer accessory,Samsung,2810.0,4700.0,1,S13,2023-03-08,Active
+SKU-ACC-020,Samsung EVO Plus 128GB microSD Pro,Computer Accessories,Samsung,3410.0,5950.0,1,S07,06-Sep-2022,Active
+SKU-ACC-021,SanDisk Ultra Flair 64GB USB Standard,PC Accessories,SanDisk,1770.0,2600.0,1,S14,2022-04-12,Active
+SKU-ACC-022,SanDisk Ultra Flair 64GB USB Pro,PC Accessories,SanDisk,2070.0,3150.0,,S14,2023-08-03,Active
+SKU-ACC-023,SanDisk Extreme Portable SSD 1TB Standard,PC Accessories,SanDisk,24680.0,35499.0,1,S03,11/03/2023,Active
+SKU-ACC-024,SanDisk Extreme Portable SSD 1TB Pro,Computer Accessories,SanDisk,27980.0,44299.0,,S14,25-Dec-2022,Active
+SKU-ACC-025,Kingston NV2 1TB NVMe SSD Standard,PC Accessories,Kingston,12960.0,18599.0,1,S03,2022-02-12,Active
+SKU-ACC-026,Kingston NV2 1TB NVMe SSD Pro,Accessories,Kingston,16510.0,23699.0,1,S14,2022-06-27,Active
+SKU-ACC-027,TP-Link Archer C6 Router Standard,Computer Accessories,TP-Link,5550.0,9900.0,1,S13,2022-03-01,Active
+SKU-ACC-028,TP-Link Archer C6 Router Pro,Computer Accessories,TP-Link,6680.0,12099.0,1,S07,18/11/2023,Active
+SKU-ACC-029,TP-Link TL-WN725N Nano Adapter Standard,Accessories,TP-Link,1160.0,2100.0,1,S14,2024-08-10,Active
+SKU-ACC-030,TP-Link TL-WN725N Nano Adapter Pro,Computer Accessories,TP-Link,1820.0,2650.0,1,S03,2023-11-25,Active
+SKU-ACC-031,Anker PowerCore 20000 Standard,Computer Accessories,Anker,6570.0,11499.0,1,S13,08-Nov-2022,Active
+SKU-ACC-032,Anker PowerCore 20000 Pro,Computer Accessories,Anker,7970.0,14399.0,1,S07,2024-12-21,Active
+SKU-ACC-033,Anker 735 GaN Charger 65W Standard,computer accessory,Anker,9890.0,14699.0,1,S03,2023-01-12,Active
+SKU-ACC-034,Anker 735 GaN Charger 65W Pro,Computer Accessories,Anker,11690.0,18099.0,1,S14,2021-11-21,Active
+SKU-ACC-035,Baseus USB-C Hub 6-in-1 Standard,computer accessory,Baseus,4910.0,7200.0,1,S13,2022-04-21,Active
+SKU-ACC-036,Ugreen HDMI 2.1 Cable 2m Standard,Computer Accessories,Ugreen,1900.0,3200.0,1,S03,2022-03-22,Active
+SKU-ACC-037,Ugreen HDMI 2.1 Cable 2m Pro,computer accessory,UGREEN,2480.0,4000.0,1,S13,2025-08-21,Active
+SKU-ACC-038,ASUS TUF Gaming K1 Keyboard Standard,PC Accessories,ASUS,7660.0,11199.0,1,S13,2024-11-29,Active
+SKU-ACC-039,ASUS TUF Gaming K1 Keyboard Pro,Computer Accessories,ASUS,9180.0,14299.0,1,S13,2025-01-10,Discontinued
+SKU-ACC-040,Lenovo Legion M300 Mouse Standard,Computer Accessories,Lenovo,3760.0,6700.0,1,S07,2022-09-20,Active
+SKU-HOM-001,Philips Air Fryer HD9252 Standard,Home Electronics,Philips,34100.0,41799.0,1,S08,2022-11-08,Active
+SKU-HOM-002,Philips Air Fryer HD9252 Deluxe,Home Appliances,Philips,40840.0,51499.0,1,S14,2021-09-26,Active
+SKU-HOM-003,Philips Steam Iron GC1905 Standard,Home Electronics,PHILIPS,7200.0,9350.0,1,S04,23/07/2023,Active
+SKU-HOM-004,Xiaomi Smart Air Purifier 4 Standard,Home Electronics,XIAOMI,52660.0,66299.0,1,S14,2023-11-26,Active
+SKU-HOM-005,Xiaomi Smart Air Purifier 4 Deluxe,Home Appliances,Xiaomi,62710.0,78099.0,1,S14,2021-12-21,Active
+SKU-HOM-006,Dawlance Microwave DW-136G Standard,Home Electronics,Dawlance,28330.0,37099.0,1,S04,2023-04-20,Active
+SKU-HOM-007,Anex Blender AG-6029 Standard,Home Electronics,Anex,11510.0,14499.0,,S08,2022-05-05,Active
+SKU-HOM-008,LG NeoChef Microwave 42L Standard,Home Electronics,LG,52540.0,66699.0,1,S08,2023-02-15,Active
+SKU-HOM-009,LG NeoChef Microwave 42L Deluxe,Home Electronics,LG,65050.0,83999.0,1,S14,2021-11-03,Active
+SKU-HOM-010,Samsung Microwave MS23 Deluxe,Home Electronics,SAMSUNG,35770.0,49199.0,1,S04,2023-02-06,Active
+SKU-HOM-011,Sony HT-S40R Soundbar Standard,Home Electronics,Sony,65930.0,90299.0,1,S08,2023-04-26,Discontinued
+SKU-HOM-012,JBL Flip 6 Speaker Standard,Home Electronics,JBL,26930.0,35699.0,1,S08,12/09/2023,Active
+SKU-HOM-013,JBL Flip 6 Speaker Deluxe,Home Electronics,JBL,33330.0,42299.0,1,S14,06/11/2021,Discontinued
+SKU-HOM-014,JBL PartyBox 110 Standard,Home Electronics,JBL,98460.0,125999.0,1,S08,06-Apr-2022,Active
+SKU-HOM-015,JBL PartyBox 110 Deluxe,Home Electronics,JBL,114390.0,153999.0,1,S08,2023-01-07,Active
+SKU-HOM-016,Xiaomi Mi Smart Camera C200 Standard,Home Appliances,Xiaomi,7410.0,9999.0,1,S04,24/03/2022,Active
+SKU-HOM-017,Haier Water Dispenser HWD-206 Standard,Home Electronics,Haier,25360.0,33199.0,1,S04,2023-08-14,Active
+SKU-HOM-018,Haier Water Dispenser HWD-206 Deluxe,home electronics,Haier,31570.0,41699.0,1,S14,2022-11-09,Active
+SKU-HOM-019,Westpoint Hair Dryer WF-6280 Standard,home electronics,Westpoint,5430.0,6800.0,1,S14,14-Nov-2021,Active
+SKU-HOM-020,Westpoint Hair Dryer WF-6280 Deluxe,Home Electronics,Westpoint,6070.0,8100.0,1,S08,10-Apr-2022,Active
+SKU-TST-001,TEST ITEM DO NOT USE,Laptops,Dell,1000.0,0.0,1,S01,2024-01-01,Active
+,Unknown cable,Accessories,,300.0,500.0,2,S07,2024-01-01,Active
+SKU-MOB-044,Infinix Note 40 Pro 256GB,Smartphones,Infinix,62550.0,71599.0,1,S02,2022-02-27,Discontinued
+SKU-MOB-001,Samsung Galaxy A15 256GB,smartphone,Samsung,49060.0,54999.0,1,S06,04-Sep-2022,Active
+SKU-WCH-016,Xiaomi Smart Band 8 LTE 44mm,Smartwatches,Xiaomi,8550.0,11299.0,1,S07,2023-07-22,Active
+SKU-HOM-006,Dawlance Microwave DW-136G Standard,Home Electronics,Dawlance,28330.0,37099.0,1,S04,2023-04-20,Active

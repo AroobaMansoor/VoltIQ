@@ -1,0 +1,17 @@
+supplier_id,supplier_name,country,city,lead_time_days,payment_terms,contact_email,phone
+S01,Paktech Distributors (Pvt) Ltd,Pakistan,Lahore,4.0,Net 30,procurement@paktech.example.com,+92-42-3097869
+S02,Indus Mobile Wholesale,Pakistan,Karachi,3.0,Net 15,procurement@indus.example.com,+92-42-3721792
+S03,Margalla Computer Supplies,Pakistan,Islamabad,5.0,Net 30,procurement@margalla.example.com,+92-42-3364262
+S04,Ravi Electronics Trading Co.,Pakistan,Lahore,4.0,Net 45,procurement@ravi.example.com,+92-42-3326623
+S05,Arabian Sea Imports,Pakistan,Karachi,9.0,Advance,procurement@arabian.example.com,+92-42-3156614
+S06,Gulf Tech FZE,United Arab Emirates,Dubai,12.0,LC 60,procurement@gulf.example.com,+92-42-3956779
+S07,Shenzhen Bright Components Ltd,China,Shenzhen,18.0,LC 90,procurement@shenzhen.example.com,+92-42-3463776
+S08,Crescent Home Appliances,Pakistan,Faisalabad,6.0,Net 30,procurement@crescent.example.com,+92-42-3563325
+S09,Visionary Displays Pvt Ltd,Pakistan,Karachi,7.0,Net 30,procurement@visionary.example.com,+92-42-3419251
+S10,Khyber Gadget House,Pakistan,Peshawar,5.0,Net 15,procurement@khyber.example.com,+92-42-3637144
+S11,Lens & Light Imaging,Pakistan,Lahore,8.0,Net 30,procurement@lens.example.com,+92-42-3095842
+S12,Silicon Valley Pakistan,Pakistan,Islamabad,,Net 45,procurement@silicon.example.com,+92-42-3146091
+S13,Sound Wave Accessories,Pakistan,Karachi,4.0,Net 15,procurement@sound.example.com,+92-42-3338565
+S14,Dragon Gate Electronics,China,Guangzhou,16.0,LC 90,procurement@dragon.example.com,+92-42-3112485
+S15,Global Console Partners,United Arab Emirates,Dubai,10.0,LC 60,procurement@global.example.com,+92-42-3086844
+S04,Ravi Electronics Trading Co.,Pakistan,Lahore,4.0,Net 45,procurement@ravi.example.com,+92-42-3326623

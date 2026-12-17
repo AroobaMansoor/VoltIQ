@@ -1,0 +1,25 @@
+[   0.2s] lake: Exporting the data warehouse to the Parquet data lake
+[   1.8s] spark: Starting Spark (local mode)
+WARNING: Using incubator modules: jdk.incubator.vector
+26/12/16 11:04:36 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+C:\Users\home\Downloads\electronics-retail-dw\.venv\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+26/12/16 11:04:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[  40.4s] generate: Generating 2,000,000 synthetic clickstream events with Spark
+[  47.2s] write: Writing clickstream to the lake as month-partitioned Parquet
+[  73.9s] analyse: 2,000,000 events ready; running analytics
+[  87.0s] analyse: Conversion funnel by category
+[  91.7s] analyse: Traffic by hour and device
+[  97.5s] analyse: Product interest vs purchase
+[ 109.6s] analyse: Market basket analysis with FP-Growth (Spark MLlib)
+[ 118.4s] analyse: Window functions: growth, moving average, ranking
+[ 120.9s] analyse: Customer cohort retention (Spark SQL)
+[ 123.8s] analyse: Performance comparison
+[ 125.2s] save: Saving results (JSON + MySQL bd_* tables)
+[ 126.0s] done: Finished — 2,000,000 events analysed in 125.2 s (MySQL: saved)
+SUCCESS: The process with PID 19788 (child process of PID 9916) has been terminated.
+SUCCESS: The process with PID 9916 (child process of PID 18848) has been terminated.
+SUCCESS: The process with PID 18848 (child process of PID 1764) has been terminated.

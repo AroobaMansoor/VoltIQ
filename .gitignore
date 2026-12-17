@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+logs/
+reports/generated/
+frontend/node_modules/
+frontend/dist/
+datasets/raw/*.bak
+.pytest_cache/
